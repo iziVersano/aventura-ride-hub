@@ -546,7 +546,7 @@ const Index = () => {
             href={whatsappLink("Hi Josh! I'm here for the ISA World Junior Surfing Championship and need a ride.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="group block max-w-md mx-auto rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl ring-1 ring-yellow-500/40 hover:ring-yellow-400 transition-all duration-300"
+            className="group block max-w-md mx-auto rounded-2xl overflow-hidden animate-flicker hover:scale-[1.01] transition-transform duration-300"
           >
             <img
               src={isaSurfChampionshipBannerImg}
