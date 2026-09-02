@@ -24,6 +24,7 @@ import taxi2VideoSrc from "@/assets/videos/taxi2.mp4";
 import taxi3VideoSrc from "@/assets/videos/taxi3.mp4";
 import joshSelfieImg from "@/assets/josh-selfie.jpg";
 import massageAlohaBannerImg from "@/assets/massage-aloha-banner.jpg";
+import isaSurfChampionshipBannerImg from "@/assets/isa-surf-championship-banner.jpg";
 import taxiTourBadgeImg from "@/assets/taxi-tour-badge.jpg";
 import reviewSarahImg from "@/assets/review-sarah.png";
 import reviewCarlosImg from "@/assets/review-carlos.png";
@@ -530,6 +531,31 @@ const Index = () => {
           </a>
         </div>
       </div>
+
+      {/* ===== ISA WORLD JUNIOR SURFING CHAMPIONSHIP BANNER ===== */}
+      <section id="isa-championship" className="py-10 md:py-14 bg-background">
+        <div className="container mx-auto px-5 md:px-4">
+          <div className="text-center mb-6 md:mb-8">
+            <p className="text-primary font-heading font-bold text-xs md:text-sm tracking-widest uppercase mb-2">Sep 4–13 · La Bocana &amp; El Sunzal</p>
+            <h2 className="font-heading font-extrabold text-2xl md:text-4xl">ISA World Junior Surfing Championship</h2>
+            <p className="text-muted-foreground text-base md:text-lg mt-3 max-w-xl mx-auto">
+              In town for the championship? Book Josh's 24/7 transport — airport runs, Tamanique &amp; Juayúa waterfalls, El Tunco, El Zonte, Santa Ana Volcano and more.
+            </p>
+          </div>
+          <a
+            href={whatsappLink("Hi Josh! I'm here for the ISA World Junior Surfing Championship and need a ride.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group block max-w-md mx-auto rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl ring-1 ring-yellow-500/40 hover:ring-yellow-400 transition-all duration-300"
+          >
+            <img
+              src={isaSurfChampionshipBannerImg}
+              alt="ISA World Junior Surfing Championship, Sep 4-13, La Bocana & El Sunzal — TaxiTours.biz 24/7 transport service with Josh, +503 7536-2408. Airport, La Union, Juayua 7 Waterfalls, Tamanique Waterfalls, Santa Ana Volcano, Punta Mango, Las Flores, El Tunco y El Zonte"
+              className="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500"
+            />
+          </a>
+        </div>
+      </section>
 
       {/* ===== MASSAGE ALOHA BANNER ===== */}
       <section id="massage" className="py-10 md:py-14 bg-secondary">
