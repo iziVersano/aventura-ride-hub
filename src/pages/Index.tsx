@@ -364,13 +364,13 @@ const Index = () => {
       </nav>
 
       {/* ===== HERO ===== */}
-      <section className="relative bg-secondary pt-[76px] md:pt-28 pb-10 md:pb-16 overflow-hidden">
-        <div className="container mx-auto px-5 md:px-4 flex flex-col items-center text-center gap-6 md:gap-8">
-          <img
-            src={taxiTourBadgeImg}
-            alt="Taxi Tour — Airport, La Unión, Juayúa 7 Waterfalls, Tamanique Waterfalls, Santa Ana Volcano, Punta Mango, Las Flores, El Tunco y El Zonte — 24/7"
-            className="w-full max-w-[320px] sm:max-w-[440px] md:max-w-[600px] lg:max-w-[720px] rounded-full shadow-2xl"
-          />
+      <section className="relative bg-secondary pt-[60px] md:pt-20 pb-10 md:pb-16 overflow-hidden">
+        <img
+          src={taxiTourBadgeImg}
+          alt="Taxi Tour — Airport, La Unión, Juayúa 7 Waterfalls, Tamanique Waterfalls, Santa Ana Volcano, Punta Mango, Las Flores, El Tunco y El Zonte — 24/7"
+          className="w-full h-auto block"
+        />
+        <div className="container mx-auto px-5 md:px-4 flex flex-col items-center text-center gap-6 md:gap-8 mt-6 md:mt-8">
           <div className="max-w-xl">
             <p className="text-primary font-heading font-bold text-xs md:text-sm tracking-widest uppercase mb-3">
               {heroLabel}
