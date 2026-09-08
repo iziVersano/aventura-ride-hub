@@ -368,7 +368,7 @@ const Index = () => {
         <img
           src={taxiTourBadgeImg}
           alt="Taxi Tour — Airport, La Unión, Juayúa 7 Waterfalls, Tamanique Waterfalls, Santa Ana Volcano, Punta Mango, Las Flores, El Tunco y El Zonte — 24/7"
-          className="w-full h-auto block"
+          className="mx-auto max-h-[38vh] sm:max-h-[44vh] md:max-h-[50vh] w-auto h-auto block"
         />
         <div className="container mx-auto px-5 md:px-4 flex flex-col items-center text-center gap-6 md:gap-8 mt-6 md:mt-8">
           <div className="max-w-xl">
