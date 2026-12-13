@@ -366,11 +366,19 @@ const Index = () => {
 
       {/* ===== HERO ===== */}
       <section className="relative bg-secondary pt-[60px] md:pt-20 pb-10 md:pb-16 overflow-hidden">
-        <img
-          src={heroSignImg}
-          alt="Josh's car in front of the Nacional Transport Service sign — Surf City El Salvador, taxitour.biz, Bienvenidos"
-          className="block w-full h-[62vh] md:h-[86vh] object-cover object-[50%_0%] md:object-[50%_3%]"
-        />
+        <div className="relative w-full overflow-hidden">
+          <img
+            src={heroSignImg}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover scale-110 blur-xl brightness-75"
+          />
+          <img
+            src={heroSignImg}
+            alt="Josh's car in front of the Nacional Transport Service sign — Surf City El Salvador, taxitour.biz, Bienvenidos"
+            className="relative block mx-auto h-[62vh] md:h-[84vh] max-w-full aspect-[733/640] object-cover object-top"
+          />
+        </div>
         <div className="container mx-auto px-5 md:px-4 flex flex-col items-center text-center gap-6 md:gap-8 mt-6 md:mt-8">
           <div className="max-w-xl">
             <p className="text-primary font-heading font-bold text-xs md:text-sm tracking-widest uppercase mb-3">
