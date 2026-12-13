@@ -26,6 +26,7 @@ import joshSelfieImg from "@/assets/josh-selfie.jpg";
 import massageAlohaBannerImg from "@/assets/massage-aloha-banner.jpg";
 import isaSurfChampionshipBannerImg from "@/assets/isa-surf-championship-banner.jpg";
 import taxiTourBadgeImg from "@/assets/taxi-tour-badge.jpg";
+import heroSignImg from "@/assets/hero-sign-surf-city.jpg";
 import reviewSarahImg from "@/assets/review-sarah.png";
 import reviewCarlosImg from "@/assets/review-carlos.png";
 import reviewEmilyJakeImg from "@/assets/review-emily-jake.png";
@@ -366,9 +367,9 @@ const Index = () => {
       {/* ===== HERO ===== */}
       <section className="relative bg-secondary pt-[60px] md:pt-20 pb-10 md:pb-16 overflow-hidden">
         <img
-          src={taxiTourBadgeImg}
-          alt="Taxi Tour — Airport, La Unión, Juayúa 7 Waterfalls, Tamanique Waterfalls, Santa Ana Volcano, Punta Mango, Las Flores, El Tunco y El Zonte — 24/7"
-          className="mx-auto max-h-[38vh] sm:max-h-[44vh] md:max-h-[50vh] w-auto h-auto block"
+          src={heroSignImg}
+          alt="Josh's car in front of the Nacional Transport Service sign — Surf City El Salvador, taxitour.biz, Bienvenidos"
+          className="block w-full h-[62vh] md:h-[86vh] object-cover object-[50%_0%] md:object-[50%_3%]"
         />
         <div className="container mx-auto px-5 md:px-4 flex flex-col items-center text-center gap-6 md:gap-8 mt-6 md:mt-8">
           <div className="max-w-xl">
